@@ -1,0 +1,97 @@
+{
+ "note": "Credits for the photographs in this folder: photos.mjs credits prints the footer block for the ones the pages use.",
+ "photos": [
+  {
+   "file": "photo-f25656710.webp",
+   "files": [
+    "photo-f25656710-500.webp",
+    "photo-f25656710-960.webp",
+    "photo-f25656710.webp"
+   ],
+   "id": "f25656710",
+   "alt": "CPAP Therapy Device",
+   "by": "Benutzer:DL5MDA",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:CPAP_Therapy_Device.JPG",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f7319959.webp",
+   "files": [
+    "photo-f7319959-500.webp",
+    "photo-f7319959-960.webp",
+    "photo-f7319959.webp"
+   ],
+   "id": "f7319959",
+   "alt": "CPAP mask 02",
+   "by": "Joe Mabel",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPAP_mask_02.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f114532149.webp",
+   "files": [
+    "photo-f114532149-500.webp",
+    "photo-f114532149-960.webp",
+    "photo-f114532149.webp"
+   ],
+   "id": "f114532149",
+   "alt": "CPAP-Beatmungsgeraet AirSense10 mit Befeuchtungstank 2021",
+   "by": "VSchagow",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:CPAP-Beatmungsgeraet_AirSense10_mit_Befeuchtungstank_2021.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f7949728.webp",
+   "files": [
+    "photo-f7949728-500.webp",
+    "photo-f7949728-960.webp",
+    "photo-f7949728.webp"
+   ],
+   "id": "f7949728",
+   "alt": "Cpap-example",
+   "by": "Mosquitopsu at English Wikipedia",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Cpap-example.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f165300668.webp",
+   "files": [
+    "photo-f165300668-500.webp",
+    "photo-f165300668-960.webp",
+    "photo-f165300668-1280.webp",
+    "photo-f165300668.webp",
+    "photo-f165300668-780x975.webp"
+   ],
+   "id": "f165300668",
+   "alt": "CPAP machine",
+   "by": "Mnalis",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:CPAP_machine.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f1952940.webp",
+   "files": [
+    "photo-f1952940-500.webp",
+    "photo-f1952940-960.webp",
+    "photo-f1952940.webp"
+   ],
+   "id": "f1952940",
+   "alt": "Continuous Positive Airway Pressure machine 2006",
+   "by": "KOJV",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Continuous_Positive_Airway_Pressure_machine_2006.jpg",
+   "source": "Wikimedia Commons"
+  }
+ ]
+}

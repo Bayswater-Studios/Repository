@@ -1,0 +1,4 @@
+[
+ { "check": "no-visual", "target": "section#book", "reason": "the booking form is one of the sections sections.md allows without a picture (price list, FAQ, specs, booking form), and its neighbours (#care, the closing photo) both carry photographs" },
+ { "check": "row-gap", "target": "section#steps > div.wrap > div.grid > article.card.card--row:nth-of-type(3)", "reason": "at 1024-1279 the kit's own system.css sends span-4 panel cards two-up and the odd last one across the row by design (its comment: 'steps, proof row: two, then one wide'); the page writes no span rule of its own" }
+]

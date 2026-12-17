@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Breath Factory: sleep clinics in Nova Scotia and Saint John</title>
+<meta name="description" content="Home sleep tests, CPAP trials, masks and breathing devices, run by registered nurses and respiratory therapists in Bedford, Dartmouth, Elmsdale and Saint John.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Breath Factory: sleep clinics in the Maritimes">
+<meta property="og:description" content="Home sleep tests, CPAP trials, masks and breathing devices at four clinics in Nova Scotia and New Brunswick.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f7f9fa">
+<!-- <link rel="canonical" href="https://the client's domain/"> : waits for the client's domain -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f7f9fa; --p-surface: #ecf0f2; --p-ink: #1f3038; --p-muted: #5d6b72;
+  --p-accent: #0d7480; --p-accent-ink: #ffffff; --p-action: #0d7480; --p-action-ink: #ffffff;
+  --p-inv-bg: #1f3038; --p-inv-surface: #2c3c44; --p-inv-ink: #f7f9fa; --p-inv-muted: #9ea7ab;
+  --p-inv-accent: #f7f9fa; --p-inv-accent-ink: #1f3038; --p-inv-action: #f7f9fa; --p-inv-action-ink: #1f3038;
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-text: "Libre Franklin", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<!-- page CSS: only inside a visual, and one --p-h per card group -->
+<style>
+  #steps .panel { --p-h: 336px; }
+  @media (min-width: 1024px) and (max-width: 1279px) { #steps .panel { --p-h: 500px; } }
+  @media (min-width: 640px) and (max-width: 1023px) { #steps .panel { --p-h: 380px; } }
+  @media (max-width: 639px) { #steps .panel { --p-h: 260px; } }
+  /* three photo cards stack past one screen from 1279 down: two screens there (layout-v4.md section 2) */
+  @media (min-width: 640px) and (max-width: 1279px) { #steps { --h: 2 } }
+  /* picture-develops: the section's one photograph on the split's right column (as the kit's service demo) */
+  .develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(560px, var(--ly-fit)); }
+  .develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+  @media (max-width: 639px) { .develop { aspect-ratio: auto; height: 64svh; } }
+</style>
+</head>
+<body>
+<!-- type: service (a clinic: people are hired), site-kind other
+     deal: hero photo (data-calm left, words in the box), nav nav-split, close close-photo, footer footer-dark,
+           rhythm dark-band (#care), buttons solid, mark dots, grounds none (kind other: flat colour)
+     palette cool-white-slate (Frost and slate): an off-white ground and a teal accent, the white of a clinic room
+           and the teal of hospital scrubs and tubing; type source-serif (Source Serif 4 / Libre Franklin), radius soft
+     moments: picture-develops on the #care photograph
+     plan (screens at 1440): hero 1 · services 1 · steps 1 · questions 1 · care 1 (dark band) · book 1 · closing 1 -->
+
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#services">Services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#services">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f7319959-500.webp" width="500" height="375" loading="lazy" alt="A nasal mask on a pillow"></div>
+              <span class="t-card">Home sleep test</span>
+              <span class="t-small muted">One night in your own bed</span>
+            </a>
+            <a class="menu-card span-4" href="#services">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f1952940-500.webp" width="500" height="375" loading="lazy" alt="A CPAP machine on a bedside table"></div>
+              <span class="t-card">CPAP trial</span>
+              <span class="t-small muted">Try a machine before you buy</span>
+            </a>
+            <a class="menu-card span-4" href="#services">
+              <div class="panel"><img class="frame__img" src="assets/img/photo-f7949728-r.webp" width="666" height="727" loading="lazy" alt="A full face mask and its tube"></div>
+              <span class="t-card">Masks and parts</span>
+              <span class="t-small muted">For the machine you have now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#steps">Steps</a></div>
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#clinics">Clinics</a></div>
+    </nav>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>The Breath Factory</a>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#book">Book a sleep study</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo" data-enter data-calm="right" aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-f165300668-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-f165300668.webp" srcset="assets/img/photo-f165300668-500.webp 500w, assets/img/photo-f165300668-960.webp 960w, assets/img/photo-f165300668-1280.webp 1280w, assets/img/photo-f165300668.webp 1920w" sizes="(min-width: 640px) 1920px, 100vw" width="1920" height="889" alt="A CPAP machine with its tube and mask laid out on a white bed sheet" style="--ly-pos: 50% 50%; --ly-pos-phone: 40% 50%" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="a CPAP machine and mask on a bed"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">Sleep clinics in the Maritimes</h1>
+        <p class="hero__lead">Home sleep tests, CPAP trials and masks from registered nurses and respiratory therapists in Bedford, Dartmouth, Elmsdale and Saint John.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#book">Book a sleep study<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#clinics">See the four clinics</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="services" style="--hm: 2" aria-labelledby="services-h">
+    <div class="wrap"><div class="grid grid--top fill">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="services-h">Sleep testing, CPAP and supplies</h2>
+        </div>
+        <ul class="rows">
+          <li><span class="rows__name">Home sleep test</span><p>A small device records one night of sleep in your own bed.</p></li>
+          <li><span class="rows__name">CPAP trial</span><p>Use a machine and mask at home before you decide to buy.</p></li>
+          <li><span class="rows__name">CPAP setup and sales</span><p>We fit your machine and mask and show you how to use them.</p></li>
+          <li><span class="rows__name">Masks and parts</span><p>Replacement masks and parts for the machine you have now.</p></li>
+          <li><span class="rows__name">Airway devices and foot care</span><p>Cough Assist and Aerobika fittings, and nursing foot care visits.</p></li>
+        </ul>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="assets/img/photo-f25656710.webp" srcset="assets/img/photo-f25656710-500.webp 500w, assets/img/photo-f25656710-960.webp 960w, assets/img/photo-f25656710.webp 1280w" sizes="1280px" width="1280" height="785" alt="A CPAP machine with its tube, power supply and a nasal mask on a bed" loading="lazy" data-source="stand-in" data-subject="a CPAP machine">
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="steps" style="--hm: 2" aria-labelledby="steps-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="steps-h">From sleep test to CPAP in 3 steps</h2>
+        <p>Most people start with one night at home and come back for the results.</p>
+      </div>
+      <div class="grid">
+        <article class="card card--row span-4">
+          <span class="step-num">1</span>
+          <h3>Sleep at home with the test</h3>
+          <p>Pick up the device at the clinic, wear it for one night and bring it back.</p>
+          <div class="panel"><img class="frame__img" src="assets/img/photo-f7319959.webp" srcset="assets/img/photo-f7319959-500.webp 500w, assets/img/photo-f7319959-960.webp 960w, assets/img/photo-f7319959.webp 1280w" sizes="(max-width: 639px) 100vw, 960px" width="1280" height="962" alt="A nasal mask and headgear lying on a pillow" loading="lazy" data-source="stand-in" data-subject="a mask on a pillow"></div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-num">2</span>
+          <h3>Try CPAP before you buy</h3>
+          <p>If the test shows sleep apnea, you take a machine and mask home on a trial.</p>
+          <div class="panel"><img class="frame__img" src="assets/img/photo-f1952940.webp" srcset="assets/img/photo-f1952940-500.webp 500w, assets/img/photo-f1952940-960.webp 960w, assets/img/photo-f1952940.webp 1280w" sizes="(max-width: 639px) 100vw, 960px" width="1280" height="962" alt="A CPAP machine and humidifier on a bedside table, the mask hung on top" loading="lazy" data-source="stand-in" data-subject="a CPAP machine at a bedside"></div>
+        </article>
+        <article class="card card--row span-4">
+          <span class="step-num">3</span>
+          <h3>Set up your own CPAP machine</h3>
+          <p>We fit the machine and mask, and replace the mask and parts as they wear.</p>
+          <div class="panel"><img class="frame__img" src="assets/img/photo-f114532149-r.webp" width="794" height="851" alt="A CPAP machine with its water tank, seen from the side" loading="lazy" data-source="stand-in" data-subject="a CPAP machine and humidifier"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions" style="--hm: 2" aria-labelledby="questions-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="questions-h">Questions</h2>
+        <p class="muted">What people ask before their first visit.</p>
+        <p><a class="link" href="mailto:hello@thebreathfactory.example">Email a clinic</a></p>
+      </div>
+      <div class="faq span-6 start-7">
+        <div class="faq__item"><h3>Can I do the sleep study at home?</h3><p>Yes. The test is a small device you wear for one night in your own bed.</p></div>
+        <div class="faq__item"><h3>Can I try CPAP before buying a machine?</h3><p>Yes. A CPAP trial lets you sleep with a machine and mask at home before you decide.</p></div>
+        <div class="faq__item"><h3>I already have a CPAP. Can I buy just a mask?</h3><p>Yes. We sell masks and replacement parts for the machine you use now.</p></div>
+        <div class="faq__item"><h3>What does the home sleep test record?</h3><p>Your breathing, oxygen level and heart rate through the night.</p></div>
+        <div class="faq__item"><h3>Is it only for sleep apnea?</h3><p>No. We also supply Cough Assist and Aerobika devices and offer nursing foot care.</p></div>
+        <div class="faq__item"><h3>Do all four clinics do sleep tests?</h3><p>Yes. Bedford, Dartmouth, Elmsdale and Saint John all do home sleep tests and CPAP.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-inverse" id="care" style="--hm: 2" aria-labelledby="care-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="care-h">Clinics run by nurses and respiratory therapists</h2>
+          <p>Each clinic is led by a registered nurse or a registered respiratory therapist. The same team tests you, fits your mask and sees you when something needs changing.</p>
+        </div>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/img/photo-f7949728-r.webp" width="666" height="727" alt="A full face mask with blue headgear connected to its tube" loading="lazy" data-source="stand-in" data-subject="a full face mask"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="book" style="--hm: 2" aria-labelledby="book-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="book-h">Book a sleep study</h2>
+          <p>Choose a clinic and tell us what you need. The clinic writes back to set a time.</p>
+        </div>
+        <ul class="rows" id="clinics">
+          <li><span class="rows__name">Bedford</span><p>Halifax, Nova Scotia</p><a class="link rows__value" href="https://www.openstreetmap.org/search?query=Bedford%20Nova%20Scotia">See the area</a></li>
+          <li><span class="rows__name">Dartmouth</span><p>Halifax, Nova Scotia</p><a class="link rows__value" href="https://www.openstreetmap.org/search?query=Dartmouth%20Nova%20Scotia">See the area</a></li>
+          <li><span class="rows__name">Elmsdale</span><p>East Hants, Nova Scotia</p><a class="link rows__value" href="https://www.openstreetmap.org/search?query=Elmsdale%20Nova%20Scotia">See the area</a></li>
+          <li><span class="rows__name">Saint John</span><p>New Brunswick</p></li>
+        </ul>
+      </div>
+      <div class="span-6 start-7">
+        <form class="form" action="mailto:hello@thebreathfactory.example" method="post" enctype="text/plain" data-endpoint="" data-sent="Your sleep study request is in. The clinic will write to set a time." novalidate>
+          <div class="field"><label for="f-name">Name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+            <p class="field__error" id="f-name-err" hidden>Write your full name.</p></div>
+          <div class="field"><label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+            <p class="field__error" id="f-email-err" hidden>Write an email address with an @, like name@example.com.</p></div>
+          <div class="field"><label for="f-clinic">Clinic</label>
+            <select id="f-clinic" name="clinic" required aria-describedby="f-clinic-err">
+              <option value="">Choose a clinic</option><option>Bedford</option><option>Dartmouth</option><option>Elmsdale</option><option>Saint John</option>
+            </select>
+            <p class="field__error" id="f-clinic-err" hidden>Choose the clinic nearest you.</p></div>
+          <div class="field"><label for="f-need">Visit for</label>
+            <select id="f-need" name="need" required aria-describedby="f-need-err">
+              <option>Home sleep test</option><option>CPAP trial</option><option>Mask or parts</option><option>Cough Assist or Aerobika</option><option>Foot care</option>
+            </select>
+            <p class="field__error" id="f-need-err" hidden>Choose what the visit is for.</p></div>
+          <div class="btn-row"><button class="btn btn--primary" type="submit">Send the booking request</button></div>
+          <p class="form__status" role="status" data-form-status></p>
+          <p class="t-small muted">The clinic answers by email to set a date and time.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Start with one night at home</h2><p class="t-lead">Home sleep tests at all four clinics.</p></div>
+        <a class="btn btn--primary" href="#book">Book a sleep study<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media"><img src="assets/img/photo-f146691892-960.webp" srcset="assets/img/photo-f146691892-500.webp 500w, assets/img/photo-f146691892-960.webp 960w" sizes="(max-width: 639px) 960px, 100vw" width="960" height="720" style="--pos: 50% 12%" alt="The air tube of a CPAP machine rising from a bedside table beside a lamp" loading="lazy" data-source="stand-in" data-subject="a CPAP machine on a bedside table"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>The Breath Factory</a>
+          <p class="footer__lede">Sleep testing, CPAP and breathing care in Nova Scotia and New Brunswick.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Services</h3><ul><li><a href="#services">Home sleep test</a></li><li><a href="#steps">How a test works</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Clinics</h3><ul><li><a href="#clinics">All four clinics</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Booking</h3><ul><li><a href="#book">Booking form</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Help</h3><ul><li><a href="#questions">Questions</a></li><li><a href="mailto:hello@thebreathfactory.example">Email a clinic</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 The Breath Factory</span>
+        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="#book">Book a sleep study</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
